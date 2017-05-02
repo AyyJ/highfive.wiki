@@ -1,1 +1,0 @@
-![](http://img.dafont.com/preview.php?text=High+Five&ttf=blacksword0&ext=2&size=36&psize=l&y=46)
