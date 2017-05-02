@@ -14,7 +14,7 @@ We will be utilizing the following branches:
 ##### `master` branch
 * The `master` branch is our production code. This code should always reflect a finished product and should be treated as "presentation ready" at all times.
 
-#### Technical Steps
+## Technical Steps
 
 ##### Testing Team Startup
 If you're on the testing team and are creating a new branch, follow the below steps. **If you're developing on a feature branch, skip to after the break.**
