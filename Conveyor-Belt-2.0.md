@@ -65,16 +65,16 @@ In v2.0 we made the following changes:
 For the actual commands and more technical details, see the main branch article [here](https://github.com/AyyJ/highfive/wiki/Branches).
 
 ##### `feature-name` branch
-    * Throughout this article, the name "feature-name" is used. This is to designate that the branch name will be reflective of the actual feature name. In our Week 3 sprint, we implemented `isValidPhone()` and `formatPhone()`. The feature name branch would be something like `validphone` or `phonefunctions`. In complicated projects, features may be broken up into more than one branch. 
-    * All development will be done within this branch. It's proper form that team members will develop locally and only push after ensuring basic unit tests pass. In addition, please make sure you monitor **Trello** to ensure you are not working on a task or area of the code someoen else is
-    * Once development between backend and frontend is complete, it's merged into the `dev` branch.
+* Throughout this article, the name "feature-name" is used. This is to designate that the branch name will be reflective of the actual feature name. In our Week 3 sprint, we implemented `isValidPhone()` and `formatPhone()`. The feature name branch would be something like `validphone` or `phonefunctions`. In complicated projects, features may be broken up into more than one branch. 
+* All development will be done within this branch. It's proper form that team members will develop locally and only push after ensuring basic unit tests pass. In addition, please make sure you monitor **Trello** to ensure you are not working on a task or area of the code someone else is
+* Once development between backend and frontend is complete, it's merged into the `dev` branch.
     
 ##### `dev` branch
-    * The `dev` branch's main purpose is to provide an almost ready version of our project. You can also think of this branch as our "staging" branch. This branch will be where end-to-end testing is completed as well as documentation. The testing team also will write more functions here. The idea is that main development is complete by this branch.
-    * A pull request is required to merge this branch into `master`.
+* The `dev` branch's main purpose is to provide an almost ready version of our project. You can also think of this branch as our "staging" branch. This branch will be where end-to-end testing is completed as well as documentation. The testing team also will write more functions here. The idea is that main development is complete by this branch.
+* A pull request is required to merge this branch into `master`.
 
 ##### `master` branch
-    * The `master` branch is our production code. This code should always reflect a finished product and should be treated as "presentation ready" at all times.
+* The `master` branch is our production code. This code should always reflect a finished product and should be treated as "presentation ready" at all times.
 
 #### Frequently Asked Questions
 
