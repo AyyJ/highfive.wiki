@@ -73,6 +73,9 @@ For the actual commands and more technical details, see the main branch article 
     * The `dev` branch's main purpose is to provide an almost ready version of our project. You can also think of this branch as our "staging" branch. This branch will be where end-to-end testing is completed as well as documentation. The testing team also will write more functions here. The idea is that main development is complete by this branch.
     * A pull request is required to merge this branch into `master`.
 
+##### `master` branch
+    * The `master` branch is our production code. This code should always reflect a finished product and should be treated as "presentation ready" at all times.
+
 #### Frequently Asked Questions
 
 To be updated
