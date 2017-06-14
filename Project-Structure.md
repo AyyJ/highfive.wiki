@@ -2,20 +2,23 @@
 ```
 ├── README.md             - README
 |                           
-├── bower.json            - Package manifest file for Bower
-├── config.codekit        - CodeKit configuration file
-├── karma.config.js       - Config settings for karma
-├── newrelic.js           - New Relic settings for app health monitoring
+├── .codeclimate.yml      - Configuration file for Code Climate
+├── .gitignore            - Configuration file for... to ignore certain files???
+├── .travis.yml           - Configuration file for Travis CI
+├── apidoc.json           - Startup file for Api Docs
+├── app.js                - Do not Know what this is for exactly
 ├── package.json          - Application dependencies 
-├── Procfile              - Commands by application on Heroku
+├── gulpfile.js           - Automation gulp scripts for build and testing???
+├── jsdocConfig.json      - Configuration file for Js Docs(We still doing this???)
+├── nightwatch.js         - Application dependencies 
 |
-├── client/               - Front end files 
-├── gulp/                 - Automation gulp scripts for build and testing 
+├── public/               - Front end files
+├── bin/                  - Echelon Stuff????
 ├── routes/               - Slack integration found here
 └── server/               - Back end files; main application(app.js) and routing
                             found here
 ```
-## Client (any unlisted folders are third-party or legacy files)
+## Public (any unlisted folders are third-party or legacy files)
 ```
 ├── assets              - Folder containing all assets related to front end
 |   ├── native          - Custom CSS and Javascript found here
