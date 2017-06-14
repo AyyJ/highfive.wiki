@@ -13,7 +13,7 @@
 ├── nightwatch.js         - Application dependencies 
 |
 ├── public/               - Front end files
-├── bin/                  - Echelon Stuff????
+├── bin/                  - Used to start up Echelon website stuff????
 ├── routes/               - Slack integration found here
 └── server/               - Back end files; main application(app.js) and routing
                             found here
