@@ -1,4 +1,3 @@
-![https://github.com/AyyJ/highfive/blob/dev/public/assets/images/echelonblack.png](https://github.com/AyyJ/highfive/blob/dev/public/assets/images/echelonblack.png)
 # How To Setup Echelon Locally
 
 **Step 1**~ Open up a terminal and ’git clone’ the repository, like so:
