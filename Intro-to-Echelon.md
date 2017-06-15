@@ -1,4 +1,4 @@
-
+![https://github.com/AyyJ/highfive/blob/dev/public/assets/images/echelonblack.png](https://github.com/AyyJ/highfive/blob/dev/public/assets/images/echelonblack.png)
 # Introduction to Echelon
 Echelon is an appointment and check-in manager aimed for small business owners.
 Business owners can sign up for Echelon and set up a check in service for there own business. I just repeated same sentences in 2 different ways….
