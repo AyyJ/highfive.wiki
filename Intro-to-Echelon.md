@@ -14,7 +14,8 @@ Our clients can set up a system for our both themselves and their customers to r
 ## Third Party Services used by Echelon
 ### -Smooch: 
 This service is used  to delegate the process of sending reminders to our clients and client’s customers. 
-More details of the Smooch can be found here at their webpage: 
+More details of the Smooch can be found here at their webpage:
+ * [https://smooch.io/](https://smooch.io/)
 
 ### -Slack: 
 Slack is used by the developers to respond to our clients for the support channel 
