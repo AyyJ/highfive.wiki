@@ -13,24 +13,25 @@
 ├── nightwatch.js         - Application dependencies 
 |
 ├── public/               - Front end files
-├── routes/               - Slack integration found here
-└── server/               - Back end files; main application(app.js) and routing
-                            found here
+├── server/               - Back end files; main application(app.js) and routing found here
+└── .../                  - All other files are meant for a separate project????
 ```
-## Public (any unlisted folders are third-party or legacy files)
+## Public 
 ```
 ├── assets              - Folder containing all assets related to front end
 |   ├── native          - Custom CSS and Javascript found here
-|   └── views           - Views for the application
-└── test                - Folder containing all tests for front end
-    └── selenium        - Folder containing Selenium script to run tests during
-                          deployment
+|   ├── views           - Views for the application
+|   ├── css             - Holds all the css files for Echelon...?
+|   └── .../            - All other unlisted folders are third-party or legacy files
+├── css                 - Folder holding the .css files...?
+└── .../                - All other files meant for separate project???
+        
 
 ```
 ## Server
 ```
 ├── app.js              - Gets all routes with `requires('./routes')`
-├── routes.js           - Main application routes
+├── routes.js           - Main application routes(More details in next section)
 |
 ├── config              - Configuration files for database, schemas, and logs
 ├── models              - Database schema
@@ -49,8 +50,7 @@
 │   ├── payment         
 │   ├── theme           
 │   └── visitorList     
-├── socket              - Updates patient queue in real time
-└── test                - Back end tests
+└── socket              - Updates patient queue in real time
 ```
 ## Routing Structure (within server/; sans other files)
 ```
