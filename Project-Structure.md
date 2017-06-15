@@ -3,30 +3,33 @@
 ├── README.md             - README
 |                           
 ├── .codeclimate.yml      - Configuration file for Code Climate
-├── .gitignore            - Configuration file for... to ignore certain files???
+├── .gitignore            - File to ignore files not needed for version control
 ├── .travis.yml           - Configuration file for Travis CI
 ├── apidoc.json           - Startup file for Api Docs
 ├── app.js                - Do not Know what this is for exactly
 ├── package.json          - Application dependencies 
-├── gulpfile.js           - Automation gulp scripts for build and testing???
-├── jsdocConfig.json      - Configuration file for Js Docs(We still doing this???)
+├── gulpfile.js           - Automation scripts
+├── jsdocConfig.json      - Configuration file for jsDoc
 ├── nightwatch.js         - Application dependencies 
 |
 ├── public/               - Front end files
 ├── server/               - Back end files; main application(app.js) and routing found here
-└── .../                  - All other files are meant for a separate project????
+├── tests/                - Home for unit testing and e2e testing
+├── routes/               - Original route files for isValidPhone()
+├── docs/                 - HighFive team page from first presentation
+└── views/                - Artifacts from Express startup
 ```
 ## Public 
 ```
 ├── assets              - Folder containing all assets related to front end
 |   ├── native          - Custom CSS and Javascript found here
 |   ├── views           - Views for the application
-|   ├── css             - Holds all the css files for Echelon...?
+|   ├── css             - Holds all the css files for Echelon
 |   └── .../            - All other unlisted folders are third-party or legacy files
-├── css                 - Folder holding the .css files...?
-└── .../                - All other files meant for separate project???
-        
+├── docs                - Generated documentation from jsDoc
+└── js                  - Javascript files for index page (heroku switch artifact)
 
+      
 ```
 ## Server
 ```
