@@ -25,6 +25,7 @@
 |   ├── native          - Custom CSS and Javascript found here
 |   ├── views           - Views for the application
 |   ├── css             - Holds all the css files for Echelon
+|   ├── apidoc          - Holds files related to apidoc generation and the html file itself as well
 |   └── .../            - All other unlisted folders are third-party or legacy files
 ├── docs                - Generated documentation from jsDoc
 └── js                  - Javascript files for index page (heroku switch artifact)
