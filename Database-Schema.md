@@ -7,6 +7,7 @@
 * **date:** `Date`
 * **provider_name:** `String`
 * **company_id:** `ObjectId` Company the appointment is related to
+* **reminder??:** `bool` To determine if Client's customers want a reminder for their appointment
 
 ## Company
 * **email:** `String` unique
