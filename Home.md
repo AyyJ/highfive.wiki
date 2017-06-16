@@ -14,7 +14,7 @@ Staging Website: [https://cse112-highfive-staging.herokuapp.com/](https://cse112
 * This website is configured to be deployed when a push is committed to the `dev` branch
 
 Development Website I: [https://cse112-highfive-dev.herokuapp.com/](https://cse112-highfive-dev.herokuapp.com/)
-* This website can be used for a variety of branches, but during our final sprint it was home for the dashboard effort. Logging in with user `test1` and password `test`. You can navigate to [https://cse112-highfive-dev.herokuapp.com/admin-dashboard](https://cse112-highfive-dev.herokuapp.com/admin-dashboard). to see the progress made.
+* This website can be used for a variety of branches, but during our final sprint it was home for the dashboard effort. Logging in with user `tests` and password `tests`. You can navigate to [https://cse112-highfive-dev.herokuapp.com/admin-dashboard](https://cse112-highfive-dev.herokuapp.com/admin-dashboard). to see the progress made.
 
 Development Website II: [https://cse112-highfive-dev2.herokuapp.com/](https://cse112-highfive-dev2.herokuapp.com/)
 * This website, just like dev, can be used for a variety of branches, but during our final sprint was home to the omnichannel effort (now merged with master)
